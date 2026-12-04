@@ -106,5 +106,5 @@ module.exports.handleReaction = async ({ event, api, handleReaction }) => {
 function TextPr(permission) {
     return permission === 0 ? "Thành Viên" :
            permission === 1 ? "Quản trị viên" :
-           permission === 2 ? "ADMINBOT" : "Toàn Quyền";
+           permission === 2 ? "ADMINBOT" : "MOJAHAID";
 }
